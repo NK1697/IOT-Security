@@ -1,0 +1,4 @@
+# Host tools outside server/pqc (PUF provisioning, captures). Installed by `make setup`.
+cryptography>=44                   # ECDSA P-256 helper-record signatures (puf_provision.py)
+esp-idf-nvs-partition-gen>=0.4     # builds the NVS image that carries the signed helper record
+pyserial>=3.5                      # serial captures (puf_capture.py, miniterm)
