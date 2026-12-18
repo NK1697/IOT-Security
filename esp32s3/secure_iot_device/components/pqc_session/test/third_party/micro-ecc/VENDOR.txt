@@ -1,0 +1,1 @@
+micro-ecc v1.1 (commit 24c60e24), https://github.com/kmackay/micro-ecc, BSD-2-Clause. HOST TESTS ONLY (P-256 ECDSA verify); never built into firmware, which uses PSA.

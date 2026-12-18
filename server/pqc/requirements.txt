@@ -1,0 +1,5 @@
+# Track B host tools (server/pqc). Pinned so pqc_kat.py vectors are byte-identical across machines.
+liboqs-python==0.16.0.2     # needs liboqs 0.16.0 shared library in ~/_oqs (see README_B0_B1.md)
+kyber-py==1.2.0             # independent FIPS 203 implementation (cross-check only)
+dilithium-py==1.5.1         # independent FIPS 204 implementation (cross-check only)
+cryptography>=44            # ECDSA P-256; >=44 for RFC 6979 deterministic ECDSA in the vectors

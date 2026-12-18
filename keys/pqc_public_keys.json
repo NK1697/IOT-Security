@@ -1,0 +1,40 @@
+{
+  "generator": "server/pqc/gen_headers.py",
+  "versions": {
+    "liboqs": "0.16.0",
+    "liboqs-python": "0.16.0.2",
+    "kyber-py": "1.2.0",
+    "dilithium-py": "1.5.1",
+    "cryptography": "51.0.1"
+  },
+  "keys": {
+    "vendor_mldsa": {
+      "alg": "ML-DSA-44",
+      "role": "offline manifest v2 signing key",
+      "ctx": "secure-iot/manifest/v2",
+      "pk_len": 1312,
+      "key_id": "80d54547f4f213d5",
+      "pk_sha256": "80d54547f4f213d546174b1d2770ceb3e521ee075d403d464d43b5576990f24b",
+      "pk_file": "keys/vendor_mldsa_pk.bin",
+      "header": "esp32s3/secure_iot_device/main/vendor_mldsa_pk.h"
+    },
+    "server_mldsa": {
+      "alg": "ML-DSA-44",
+      "role": "online ServerHello signing key",
+      "ctx": "secure-iot/hs/v1/server",
+      "pk_len": 1312,
+      "key_id": "f17e599c02f842b9",
+      "pk_sha256": "f17e599c02f842b9c8da763caa4d1d908510964652bd08af1547493967776ce9",
+      "pk_file": "keys/server_mldsa_pk.bin",
+      "header": "esp32s3/secure_iot_device/main/server_mldsa_pk.h"
+    },
+    "provisioning_p256": {
+      "alg": "ECDSA P-256",
+      "role": "PUF helper record v2 signing",
+      "key_id": "1b9e3de60c4222d2",
+      "pub_raw65_sha256": "1b9e3de60c4222d2ef62d92ce485f83af3a49bd5cc994953d64ed218369dd96f",
+      "pk_file": "keys/provisioning_public.pem",
+      "header": "esp32s3/secure_iot_device/main/provisioning_public_key.h"
+    }
+  }
+}
