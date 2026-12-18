@@ -209,7 +209,6 @@ docs/PROJECT_EXPLAINED.md     beginner's guide to the whole project
 docs/architecture/            design, plans, feasibility study, adversarial review
 docs/runbooks/                step-by-step hardware procedures for each gate
 docs/history/                 earlier status reports and the original prototype README
-bootloader/, crypto/, device/, firmware/, esp8266/   original C++/ESP8266 prototype (historical)
 ```
 
 ## Verified results (ESP32-S3-WROOM-1 @ 160 MHz, ESP-IDF v6.1)
@@ -294,4 +293,4 @@ and reopened downgrades.
 - Gate runbooks (hardware procedures): [docs/runbooks/](docs/runbooks/)
 - Host gates and wire formats: [server/pqc/README_B0_B1.md](server/pqc/README_B0_B1.md), [server/pqc/README_B2_B4.md](server/pqc/README_B2_B4.md)
 - Proof logs: [server/pqc/logs/](server/pqc/logs/)
-- History: [docs/history/](docs/history/)
+- History: [docs/history/](docs/history/) (the original C++/ESP8266 prototype lives in git history, before this release)

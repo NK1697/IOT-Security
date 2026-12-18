@@ -67,9 +67,6 @@ a.out
 *.out
 components/*/test/build/
 esp32s3/secure_iot_device/components/*/test/out/
-sign_firmware
-secure_boot
-device_data/
 
 # --- Editors, OS, scratch ---------------------------------------------------
 .DS_Store

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Set the build switches in main/main.c for one of the Gate I1 / release profiles, so no
-#define is edited by hand. Run after apply_i1_main_patch.py. Prints what changed.
+#define is edited by hand. Prints what changed.
 
 Usage: python3 set_fw_profile.py <path-to>/esp32s3/secure_iot_device <profile> --version N
        python3 set_fw_profile.py <path-to>/esp32s3/secure_iot_device --show
