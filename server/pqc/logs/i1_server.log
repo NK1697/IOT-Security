@@ -1,0 +1,396 @@
+liboqs-python faulthandler is disabled
+PQC OTA server on 0.0.0.0:8001, server key_id f17e599c02f842b9, registry $REPO/server/pqc/state/registry.sqlite3
+Release: none in ~/pqc_i1/empty
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session cb1bda0c3c3cb29ae55f54363d8f88c4
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session cb1bda0c3c3cb29ae55f54363d8f88c4 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+  device f56263de5b7a2147616e6f37bc3faf6f confirmed v12
+192.0.2.62 - "POST /pqc/v1/s/cb1bda0c3c3cb29ae55f54363d8f88c4 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/cb1bda0c3c3cb29ae55f54363d8f88c4 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/cb1bda0c3c3cb29ae55f54363d8f88c4 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session b9d96bbcc5ef1e4d5e372cc0723411cc
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session b9d96bbcc5ef1e4d5e372cc0723411cc open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/b9d96bbcc5ef1e4d5e372cc0723411cc HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/b9d96bbcc5ef1e4d5e372cc0723411cc HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session 5f602b4143bf9063d8c02627e158015a
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 5f602b4143bf9063d8c02627e158015a open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/5f602b4143bf9063d8c02627e158015a HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/5f602b4143bf9063d8c02627e158015a HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session be8cf97ac4b18bbdd64ad4f2b6bcfb29
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session be8cf97ac4b18bbdd64ad4f2b6bcfb29 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/be8cf97ac4b18bbdd64ad4f2b6bcfb29 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/be8cf97ac4b18bbdd64ad4f2b6bcfb29 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session d2aeae63daaa6b2c13ae9b291ba2925d
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session d2aeae63daaa6b2c13ae9b291ba2925d open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/d2aeae63daaa6b2c13ae9b291ba2925d HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/d2aeae63daaa6b2c13ae9b291ba2925d HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session 39c52e5f80490d8cdcc49f6ecaf253c7
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 39c52e5f80490d8cdcc49f6ecaf253c7 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/39c52e5f80490d8cdcc49f6ecaf253c7 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/39c52e5f80490d8cdcc49f6ecaf253c7 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session f5b5fc9efd6ee138a24c39577a3d966f
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session f5b5fc9efd6ee138a24c39577a3d966f open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/f5b5fc9efd6ee138a24c39577a3d966f HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/f5b5fc9efd6ee138a24c39577a3d966f HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session 3eb2eff9aa848e80bc78f520fe421afe
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 3eb2eff9aa848e80bc78f520fe421afe open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/3eb2eff9aa848e80bc78f520fe421afe HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/3eb2eff9aa848e80bc78f520fe421afe HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session a3d6f5c242b0a3c5a4ddf47eb6b48ac3
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session a3d6f5c242b0a3c5a4ddf47eb6b48ac3 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a3d6f5c242b0a3c5a4ddf47eb6b48ac3 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a3d6f5c242b0a3c5a4ddf47eb6b48ac3 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session 3da213b533dd8efd703e5cdbc2b04a4a
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 3da213b533dd8efd703e5cdbc2b04a4a open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/3da213b533dd8efd703e5cdbc2b04a4a HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/3da213b533dd8efd703e5cdbc2b04a4a HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session cec2ff14c7c8cb5783361bf69fc9fcf7
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session cec2ff14c7c8cb5783361bf69fc9fcf7 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/cec2ff14c7c8cb5783361bf69fc9fcf7 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/cec2ff14c7c8cb5783361bf69fc9fcf7 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session 5b5338478fb5436f59205371ef8b144c
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 5b5338478fb5436f59205371ef8b144c open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/5b5338478fb5436f59205371ef8b144c HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/5b5338478fb5436f59205371ef8b144c HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session 920ecfabdda064f741dd081e1cd9e24a
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 920ecfabdda064f741dd081e1cd9e24a open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/920ecfabdda064f741dd081e1cd9e24a HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/920ecfabdda064f741dd081e1cd9e24a HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session b402a08632890ebcdc5f54ffa8f90e10
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session b402a08632890ebcdc5f54ffa8f90e10 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/b402a08632890ebcdc5f54ffa8f90e10 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/b402a08632890ebcdc5f54ffa8f90e10 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session d65b67dbc253665a3772ce784d493d60
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session d65b67dbc253665a3772ce784d493d60 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/d65b67dbc253665a3772ce784d493d60 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/d65b67dbc253665a3772ce784d493d60 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session 207411bb7e40c864a0f8684475571802
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 207411bb7e40c864a0f8684475571802 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/207411bb7e40c864a0f8684475571802 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/207411bb7e40c864a0f8684475571802 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session bc13202de63fa1676c104c2d6cd07158
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session bc13202de63fa1676c104c2d6cd07158 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc13202de63fa1676c104c2d6cd07158 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc13202de63fa1676c104c2d6cd07158 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session 5f1532d6707194ca6032ed9c15918fcd
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 5f1532d6707194ca6032ed9c15918fcd open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/5f1532d6707194ca6032ed9c15918fcd HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/5f1532d6707194ca6032ed9c15918fcd HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('192.0.2.62', 65065)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 476, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 442, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socket.py", line 738, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session 8cb63651b3a2d7128394fae9c3b2ab38
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 8cb63651b3a2d7128394fae9c3b2ab38 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/8cb63651b3a2d7128394fae9c3b2ab38 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/8cb63651b3a2d7128394fae9c3b2ab38 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session 2fd5d5715674ebbc48d13755bba0a731
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 2fd5d5715674ebbc48d13755bba0a731 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/2fd5d5715674ebbc48d13755bba0a731 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/2fd5d5715674ebbc48d13755bba0a731 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session 12732e61aed553aea3dcde46fcf1cf60
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 12732e61aed553aea3dcde46fcf1cf60 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/12732e61aed553aea3dcde46fcf1cf60 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/12732e61aed553aea3dcde46fcf1cf60 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session 5c724419db01aa1705fe339c64bdbd38
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 5c724419db01aa1705fe339c64bdbd38 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/5c724419db01aa1705fe339c64bdbd38 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/5c724419db01aa1705fe339c64bdbd38 HTTP/1.1" 200 -
+liboqs-python faulthandler is disabled
+PQC OTA server on 0.0.0.0:8001, server key_id f17e599c02f842b9, registry $REPO/server/pqc/state/registry.sqlite3
+Release: v13, 985696 B, target 'ESP32-S3-WROOM-1', key_id 80d54547f4f213d5
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session 30382ce2af8aa91bf7a156b8a0d61444
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 30382ce2af8aa91bf7a156b8a0d61444 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+  session 30382ce2af8aa91bf7a156b8a0d61444: offering v13 (device fw 12, max_ver 12)
+192.0.2.62 - "POST /pqc/v1/s/30382ce2af8aa91bf7a156b8a0d61444 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/30382ce2af8aa91bf7a156b8a0d61444 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/30382ce2af8aa91bf7a156b8a0d61444 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/30382ce2af8aa91bf7a156b8a0d61444 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/30382ce2af8aa91bf7a156b8a0d61444 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/30382ce2af8aa91bf7a156b8a0d61444 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/30382ce2af8aa91bf7a156b8a0d61444 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/30382ce2af8aa91bf7a156b8a0d61444 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/30382ce2af8aa91bf7a156b8a0d61444 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/30382ce2af8aa91bf7a156b8a0d61444 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/30382ce2af8aa91bf7a156b8a0d61444 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/30382ce2af8aa91bf7a156b8a0d61444 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/30382ce2af8aa91bf7a156b8a0d61444 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/30382ce2af8aa91bf7a156b8a0d61444 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session 79f88adc122729e3a277926944ef5fba
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 79f88adc122729e3a277926944ef5fba open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+  session 79f88adc122729e3a277926944ef5fba: offering v13 (device fw 12, max_ver 12)
+192.0.2.62 - "POST /pqc/v1/s/79f88adc122729e3a277926944ef5fba HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/79f88adc122729e3a277926944ef5fba HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/79f88adc122729e3a277926944ef5fba HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/79f88adc122729e3a277926944ef5fba HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/79f88adc122729e3a277926944ef5fba HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/79f88adc122729e3a277926944ef5fba HTTP/1.1" 200 -
+liboqs-python faulthandler is disabled
+PQC OTA server on 0.0.0.0:8001, server key_id f17e599c02f842b9, registry $REPO/server/pqc/state/registry.sqlite3
+Release: v13, 985696 B, target 'ESP32-S3-WROOM-1', key_id 80d54547f4f213d5
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 12 -> session a56415c74444918b470dc1e1c2f4a858
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session a56415c74444918b470dc1e1c2f4a858 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+  session a56415c74444918b470dc1e1c2f4a858: offering v13 (device fw 12, max_ver 12)
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/a56415c74444918b470dc1e1c2f4a858 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session 716a9ae249161d4e477edf4a641c6785
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 716a9ae249161d4e477edf4a641c6785 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+  device f56263de5b7a2147616e6f37bc3faf6f confirmed v13
+192.0.2.62 - "POST /pqc/v1/s/716a9ae249161d4e477edf4a641c6785 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/716a9ae249161d4e477edf4a641c6785 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/716a9ae249161d4e477edf4a641c6785 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session c9eb8e78d8da7094eae240132e049bc0
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: BAD ClientFinished for f56263de5b7a2147616e6f37bc3faf6f (clone or wrong K_dev)
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session 848f360c11c6b5befed184f2ff7a9798
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 848f360c11c6b5befed184f2ff7a9798 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/848f360c11c6b5befed184f2ff7a9798 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/848f360c11c6b5befed184f2ff7a9798 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session 767a24c4a6c501d366be5ab0ce272ba4
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 767a24c4a6c501d366be5ab0ce272ba4 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/767a24c4a6c501d366be5ab0ce272ba4 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/767a24c4a6c501d366be5ab0ce272ba4 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session c4fb45322d8761f49a691e2377971ab6
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session c4fb45322d8761f49a691e2377971ab6 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/c4fb45322d8761f49a691e2377971ab6 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/c4fb45322d8761f49a691e2377971ab6 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session b98e4b6191e09469546815b581c77c9b
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session b98e4b6191e09469546815b581c77c9b open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/b98e4b6191e09469546815b581c77c9b HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/b98e4b6191e09469546815b581c77c9b HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session 88d6d04cb2418e8a519bd14ecf572367
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 88d6d04cb2418e8a519bd14ecf572367 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/88d6d04cb2418e8a519bd14ecf572367 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/88d6d04cb2418e8a519bd14ecf572367 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session 5cdf8bc1e47e80b6513cc876e3add752
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 5cdf8bc1e47e80b6513cc876e3add752 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/5cdf8bc1e47e80b6513cc876e3add752 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/5cdf8bc1e47e80b6513cc876e3add752 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session d35912de02d875eb1fb35a991217576c
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session d35912de02d875eb1fb35a991217576c open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/d35912de02d875eb1fb35a991217576c HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/d35912de02d875eb1fb35a991217576c HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session 7251eb9fe107737fb08ac8315ac831ec
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 7251eb9fe107737fb08ac8315ac831ec open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/7251eb9fe107737fb08ac8315ac831ec HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/7251eb9fe107737fb08ac8315ac831ec HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session 09a581ca2f02e90ae62c1e9862ee82c9
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 09a581ca2f02e90ae62c1e9862ee82c9 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/09a581ca2f02e90ae62c1e9862ee82c9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/09a581ca2f02e90ae62c1e9862ee82c9 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session 4d928beb90fb842b295c1c842f2f6a36
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 4d928beb90fb842b295c1c842f2f6a36 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/4d928beb90fb842b295c1c842f2f6a36 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/4d928beb90fb842b295c1c842f2f6a36 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session aa25f90800726a2cac6c472ff5ebfcfe
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session aa25f90800726a2cac6c472ff5ebfcfe open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/aa25f90800726a2cac6c472ff5ebfcfe HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/aa25f90800726a2cac6c472ff5ebfcfe HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session e759d28bb0d86d2d8e7f774c4a4da304
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session e759d28bb0d86d2d8e7f774c4a4da304 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/e759d28bb0d86d2d8e7f774c4a4da304 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/e759d28bb0d86d2d8e7f774c4a4da304 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session d705beebd6cbbbb381539edd4a291589
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session d705beebd6cbbbb381539edd4a291589 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/d705beebd6cbbbb381539edd4a291589 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/d705beebd6cbbbb381539edd4a291589 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session 31d6c851f174542918fae590930ff77f
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 31d6c851f174542918fae590930ff77f open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/31d6c851f174542918fae590930ff77f HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/31d6c851f174542918fae590930ff77f HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session fe26eb22f92b5dd905527c28b0be1a3d
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session fe26eb22f92b5dd905527c28b0be1a3d open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/fe26eb22f92b5dd905527c28b0be1a3d HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/fe26eb22f92b5dd905527c28b0be1a3d HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session 18bac62478d66c762dc605ac55bd0889
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 18bac62478d66c762dc605ac55bd0889 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/18bac62478d66c762dc605ac55bd0889 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/18bac62478d66c762dc605ac55bd0889 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session 8aeba78d743a709d9627d529c91c149c
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 8aeba78d743a709d9627d529c91c149c open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/8aeba78d743a709d9627d529c91c149c HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/8aeba78d743a709d9627d529c91c149c HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session e1e524f37eeecd9db5e2f2279fa51dee
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session e1e524f37eeecd9db5e2f2279fa51dee open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/e1e524f37eeecd9db5e2f2279fa51dee HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/e1e524f37eeecd9db5e2f2279fa51dee HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session 20dcfd6fdf601a21cbe41b1dad81283e
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 20dcfd6fdf601a21cbe41b1dad81283e open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/20dcfd6fdf601a21cbe41b1dad81283e HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/20dcfd6fdf601a21cbe41b1dad81283e HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session bb22689466dde60339e7b730db11643c
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session bb22689466dde60339e7b730db11643c open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bb22689466dde60339e7b730db11643c HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bb22689466dde60339e7b730db11643c HTTP/1.1" 200 -
+liboqs-python faulthandler is disabled
+PQC OTA server on 0.0.0.0:8001, server key_id f17e599c02f842b9, registry $REPO/server/pqc/state/registry.sqlite3
+Release: v14, 977664 B, target 'ESP32-S3-WROOM-1', key_id 80d54547f4f213d5
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 13 -> session bc309a0dba13ed68e3e805af6014b0e9
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session bc309a0dba13ed68e3e805af6014b0e9 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+  session bc309a0dba13ed68e3e805af6014b0e9: offering v14 (device fw 13, max_ver 13)
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/bc309a0dba13ed68e3e805af6014b0e9 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 14 -> session e3dd411ae0dd129791c3c841fd9876d6
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session e3dd411ae0dd129791c3c841fd9876d6 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+  device f56263de5b7a2147616e6f37bc3faf6f confirmed v14
+192.0.2.62 - "POST /pqc/v1/s/e3dd411ae0dd129791c3c841fd9876d6 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/e3dd411ae0dd129791c3c841fd9876d6 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/e3dd411ae0dd129791c3c841fd9876d6 HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 14 -> session 95a5319f00078d0f163306395e5736cc
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session 95a5319f00078d0f163306395e5736cc open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/95a5319f00078d0f163306395e5736cc HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/95a5319f00078d0f163306395e5736cc HTTP/1.1" 200 -
+  hs/init: device f56263de5b7a2147616e6f37bc3faf6f fw 14 -> session deaf6af5f2d5e7ca29d67000e71f4286
+192.0.2.62 - "POST /pqc/v1/hs/init HTTP/1.1" 200 -
+  hs/finish: session deaf6af5f2d5e7ca29d67000e71f4286 open
+192.0.2.62 - "POST /pqc/v1/hs/finish HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/deaf6af5f2d5e7ca29d67000e71f4286 HTTP/1.1" 200 -
+192.0.2.62 - "POST /pqc/v1/s/deaf6af5f2d5e7ca29d67000e71f4286 HTTP/1.1" 200 -

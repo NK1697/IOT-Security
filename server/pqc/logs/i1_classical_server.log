@@ -1,0 +1,8 @@
+Secure OTA server listening on port 8000
+Serving release files from: $REPO/server/signed
+192.0.2.62 - "GET /firmware.manifest HTTP/1.1" 200 -
+Served /firmware.manifest: 250 bytes
+192.0.2.62 - "GET /firmware.bin HTTP/1.1" 200 -
+Served /firmware.bin: 985280 bytes
+192.0.2.62 - "GET /firmware.manifest HTTP/1.1" 200 -
+Served /firmware.manifest: 250 bytes

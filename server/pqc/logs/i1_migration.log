@@ -1,0 +1,582 @@
+--- forcing DTR inactive
+--- forcing RTS inactive
+--- Miniterm on /dev/cu.wchusbserialXXXXXXXXXXX  115200,8,N,1 ---
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H ---
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1544
+load:0x403c8700,len:0xe04
+load:0x403cb700,len:0x2fa0
+entry 0x403c8908
+
+[PUF_HOOK] Diagnostic hook bootloader_before_init executed (Target: 0x3FCF1000)
+I (32) boot: ESP-IDF v6.1 2nd stage bootloader
+I (32) boot: compile time Oct 29 2026 21:54:13
+I (32) boot: Multicore bootloader
+I (32) boot: chip revision: v0.2
+I (35) boot: efuse block revision: v1.3
+I (38) boot.esp32s3: Boot SPI Speed : 80MHz
+I (42) boot.esp32s3: SPI Mode       : DIO
+I (46) boot.esp32s3: SPI Flash Size : 8MB
+I (50) boot: Enabling RNG early entropy source...
+I (54) boot: Partition Table:
+I (57) boot: ## Label            Usage          Type ST Offset   Length
+I (63) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (70) boot:  1 otadata          OTA data         01 00 0000f000 00002000
+I (76) boot:  2 phy_init         RF data          01 01 00011000 00001000
+I (83) boot:  3 ota_0            OTA app          00 10 00020000 00180000
+I (89) boot:  4 ota_1            OTA app          00 11 001a0000 00180000
+I (96) boot: End of partition table
+I (99) esp_image: segment 0: paddr=00020020 vaddr=3c0b0020 size=229bch (141756) map
+I (132) esp_image: segment 1: paddr=000429e4 vaddr=3fc97c00 size=05184h ( 20868) load
+I (137) esp_image: segment 2: paddr=00047b70 vaddr=40374000 size=084a8h ( 33960) load
+I (145) esp_image: segment 3: paddr=00050020 vaddr=42000020 size=aa388h (697224) map
+I (273) esp_image: segment 4: paddr=000fa3b0 vaddr=4037c4a8 size=0b710h ( 46864) load
+I (284) esp_image: segment 5: paddr=00105ac8 vaddr=50000000 size=0002ch (    44) load
+I (293) boot: Loaded app from partition at offset 0x20000
+I (293) boot: Disabling RNG early entropy source...
+I (303) cpu_start: Multicore app
+I (311) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (312) cpu_start: Pro cpu start user code
+I (312) cpu_start: cpu freq: 160000000 Hz
+I (314) app_init: Application information:
+I (317) app_init: Project name:     secure_iot_device
+I (322) app_init: App version:      835a371-dirty
+I (327) app_init: Compile time:     Oct 29 2026 21:39:31
+I (332) app_init: ELF file SHA256:  741735cf4...
+I (336) app_init: ESP-IDF:          v6.1
+I (340) efuse_init: Min chip rev:     v0.0
+I (344) efuse_init: Max chip rev:     v0.99 
+I (348) efuse_init: Chip rev:         v0.2
+I (351) heap_init: Initializing. RAM available for dynamic allocation:
+I (358) heap_init: At 3FCA8F10 len 00040800 (258 KiB): RAM
+I (363) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (368) heap_init: At 3FCF0000 len 00004000 (16 KiB): DRAM
+I (373) heap_init: At 3FCF4400 len 00003C00 (15 KiB): DRAM
+I (378) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (385) spi_flash: detected chip: gd
+I (387) spi_flash: flash io: dio
+I (391) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (396) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (403) main_task: Started on CPU0
+I (433) main_task: Calling app_main()
+I (883) PUF: helper record signature OK (v2, bound to this chip's MAC)
+I (893) PUF: key reconstructed: BCH corrected 2,1 of 24 per block; 283 of 5110 raw bits
+I (903) PUF: key fingerprint e2db2c5068053172 (public, for comparing boots)
+I (903) PUF: state: READY
+I (903) SECURE_IOT: Secure IoT device starting
+I (903) SECURE_IOT: [I1] boot fw=11 reset=POWERON puf=READY ds_round=0
+I (923) pqc: [PQC] device_id=f56263de5b7a2147616e6f37bc3faf6f
+I (943) pqc: [PQC] identity: task stack used_peak=10240 of 24576
+I (943) SECURE_IOT: Compiled firmware version: 11
+I (1363) SECURE_IOT: PASS: Valid ECDSA signature accepted
+I (1793) SECURE_IOT: PASS: Tampered signature rejected
+I (1793) SECURE_IOT: PASS: ECDSA self-tests completed
+I (1803) pqc: [PQC_OTA] ota/max_ver 10 -> 11
+I (1803) pp: pp rom version: e7ae62f
+I (1803) net80211: net80211 rom version: e7ae62f
+I (1813) wifi:wifi driver task: 3fced7f4, prio:23, stack:6656, core=0
+I (1823) wifi:wifi firmware version: e12a754
+I (1823) wifi:wifi certification version: v7.0
+I (1823) wifi:config NVS flash: enabled
+I (1823) wifi:config nano formatting: disabled
+I (1823) wifi:Init data frame dynamic rx buffer num: 32
+I (1833) wifi:Init static rx mgmt buffer num: 5
+I (1833) wifi:Init management short buffer num: 32
+I (1843) wifi:Init dynamic tx buffer num: 32
+I (1843) wifi:Init static tx FG buffer num: 2
+I (1843) wifi:Init static rx buffer size: 1600
+I (1853) wifi:Init static rx buffer num: 10
+I (1853) wifi:Init dynamic rx buffer num: 32
+I (1863) wifi_init: rx ba win: 6
+I (1863) wifi_init: accept mbox: 6
+I (1863) wifi_init: tcpip mbox: 32
+I (1873) wifi_init: udp mbox: 6
+I (1873) wifi_init: tcp mbox: 6
+I (1873) wifi_init: tcp tx win: 5760
+I (1873) wifi_init: tcp rx win: 5760
+I (1883) wifi_init: tcp mss: 1440
+I (1883) wifi_init: WiFi IRAM OP enabled
+I (1883) wifi_init: WiFi RX IRAM OP enabled
+W (1893) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2
+I (1903) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10
+I (1943) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)
+I (1963) wifi:mode : sta (02:00:00:00:00:01)
+I (1963) wifi:enable tsf
+W (4373) SECURE_IOT: Wi-Fi disconnected; retrying
+W (6783) SECURE_IOT: Wi-Fi disconnected; retrying
+W (9203) SECURE_IOT: Wi-Fi disconnected; retrying
+W (11613) SECURE_IOT: Wi-Fi disconnected; retrying
+W (14023) SECURE_IOT: Wi-Fi disconnected; retrying
+W (16443) SECURE_IOT: Wi-Fi disconnected; retrying
+W (18853) SECURE_IOT: Wi-Fi disconnected; retrying
+W (21263) SECURE_IOT: Wi-Fi disconnected; retrying
+W (23683) SECURE_IOT: Wi-Fi disconnected; retrying
+W (26093) SECURE_IOT: Wi-Fi disconnected; retrying
+I (26223) wifi:state: init -> auth (0xb0)
+I (28773) wifi:state: auth -> init (0x200)
+W (28783) SECURE_IOT: Wi-Fi disconnected; retrying
+I (31083) wifi:state: init -> auth (0xb0)
+E (31963) SECURE_IOT: Wi-Fi unavailable; skipping OTA check
+I (31963) main_task: Returned from app_main()
+I (35393) wifi:state: auth -> init (0x200)
+W (35403) SECURE_IOT: Wi-Fi disconnected; retrying
+I (37703) wifi:state: init -> auth (0xb0)
+I (40243) wifi:state: auth -> init (0x200)
+W (40253) SECURE_IOT: Wi-Fi disconnected; retrying
+I (42553) wifi:state: init -> auth (0xb0)
+I (43133) wifi:state: auth -> assoc (0x0)
+I (43163) wifi:state: assoc -> run (0x10)
+I (43193) wifi:connected with <wifi-ssid>, aid = 1, channel 1, BW20, bssid = 02:00:00:00:00:02
+I (43193) wifi:security: WPA3-SAE H2E, phy: bgn, rssi: -43, cipher(pairwise:0x3, group:0x3), pmf:1
+I (43263) wifi:pm start, type: 1
+
+I (43263) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (43263) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+I (43273) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us
+I (43273) wifi:AP's beacon interval = 102400 us, DTIM period = 2
+I (43323) wifi:<ba-add>idx:0 (ifx:0, 02:00:00:00:00:02), tid:0, ssn:0, winSize:64
+I (44343) esp_netif_handlers: sta ip: 192.0.2.62, mask: 255.255.255.0, gw: 192.0.2.1
+I (44343) SECURE_IOT: Device IP: 192.0.2.62
+I (44343) SECURE_IOT: PASS: Wi-Fi connected
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1544
+load:0x403c8700,len:0xe04
+load:0x403cb700,len:0x2fa0
+entry 0x403c8908
+
+[PUF_HOOK] Diagnostic hook bootloader_before_init executed (Target: 0x3FCF1000)
+I (32) boot: ESP-IDF v6.1 2nd stage bootloader
+I (32) boot: compile time Oct 29 2026 21:54:13
+I (32) boot: Multicore bootloader
+I (32) boot: chip revision: v0.2
+I (35) boot: efuse block revision: v1.3
+I (38) boot.esp32s3: Boot SPI Speed : 80MHz
+I (42) boot.esp32s3: SPI Mode       : DIO
+I (46) boot.esp32s3: SPI Flash Size : 8MB
+I (50) boot: Enabling RNG early entropy source...
+I (54) boot: Partition Table:
+I (57) boot: ## Label            Usage          Type ST Offset   Length
+I (63) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (70) boot:  1 otadata          OTA data         01 00 0000f000 00002000
+I (76) boot:  2 phy_init         RF data          01 01 00011000 00001000
+I (83) boot:  3 ota_0            OTA app          00 10 00020000 00180000
+I (89) boot:  4 ota_1            OTA app          00 11 001a0000 00180000
+I (96) boot: End of partition table
+I (99) esp_image: segment 0: paddr=00020020 vaddr=3c0b0020 size=229bch (141756) map
+I (132) esp_image: segment 1: paddr=000429e4 vaddr=3fc97c00 size=05184h ( 20868) load
+I (137) esp_image: segment 2: paddr=00047b70 vaddr=40374000 size=084a8h ( 33960) load
+I (145) esp_image: segment 3: paddr=00050020 vaddr=42000020 size=aa388h (697224) map
+I (273) esp_image: segment 4: paddr=000fa3b0 vaddr=4037c4a8 size=0b710h ( 46864) load
+I (284) esp_image: segment 5: paddr=00105ac8 vaddr=50000000 size=0002ch (    44) load
+I (293) boot: Loaded app from partition at offset 0x20000
+I (293) boot: Disabling RNG early entropy source...
+I (303) cpu_start: Multicore app
+I (311) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (312) cpu_start: Pro cpu start user code
+I (312) cpu_start: cpu freq: 160000000 Hz
+I (314) app_init: Application information:
+I (317) app_init: Project name:     secure_iot_device
+I (322) app_init: App version:      835a371-dirty
+I (327) app_init: Compile time:     Oct 29 2026 21:39:31
+I (332) app_init: ELF file SHA256:  741735cf4...
+I (336) app_init: ESP-IDF:          v6.1
+I (340) efuse_init: Min chip rev:     v0.0
+I (344) efuse_init: Max chip rev:     v0.99 
+I (348) efuse_init: Chip rev:         v0.2
+I (351) heap_init: Initializing. RAM available for dynamic allocation:
+I (358) heap_init: At 3FCA8F10 len 00040800 (258 KiB): RAM
+I (363) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (368) heap_init: At 3FCF0000 len 00004000 (16 KiB): DRAM
+I (373) heap_init: At 3FCF4400 len 00003C00 (15 KiB): DRAM
+I (378) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (385) spi_flash: detected chip: gd
+I (387) spi_flash: flash io: dio
+I (391) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (396) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (403) main_task: Started on CPU0
+I (433) main_task: Calling app_main()
+I (883) PUF: helper record signature OK (v2, bound to this chip's MAC)
+I (893) PUF: key reconstructed: BCH corrected 1,0 of 24 per block; 274 of 5110 raw bits
+I (903) PUF: key fingerprint e2db2c5068053172 (public, for comparing boots)
+I (903) PUF: state: READY
+I (903) SECURE_IOT: Secure IoT device starting
+I (903) SECURE_IOT: [I1] boot fw=11 reset=POWERON puf=READY ds_round=0
+I (923) pqc: [PQC] device_id=f56263de5b7a2147616e6f37bc3faf6f
+I (943) pqc: [PQC] identity: task stack used_peak=10240 of 24576
+I (943) SECURE_IOT: Compiled firmware version: 11
+I (1363) SECURE_IOT: PASS: Valid ECDSA signature accepted
+I (1793) SECURE_IOT: PASS: Tampered signature rejected
+I (1793) SECURE_IOT: PASS: ECDSA self-tests completed
+I (1793) pp: pp rom version: e7ae62f
+I (1793) net80211: net80211 rom version: e7ae62f
+I (1813) wifi:wifi driver task: 3fced770, prio:23, stack:6656, core=0
+I (1823) wifi:wifi firmware version: e12a754
+I (1823) wifi:wifi certification version: v7.0
+I (1823) wifi:config NVS flash: enabled
+I (1823) wifi:config nano formatting: disabled
+I (1823) wifi:Init data frame dynamic rx buffer num: 32
+I (1833) wifi:Init static rx mgmt buffer num: 5
+I (1833) wifi:Init management short buffer num: 32
+I (1843) wifi:Init dynamic tx buffer num: 32
+I (1843) wifi:Init static tx FG buffer num: 2
+I (1843) wifi:Init static rx buffer size: 1600
+I (1853) wifi:Init static rx buffer num: 10
+I (1853) wifi:Init dynamic rx buffer num: 32
+I (1863) wifi_init: rx ba win: 6
+I (1863) wifi_init: accept mbox: 6
+I (1863) wifi_init: tcpip mbox: 32
+I (1863) wifi_init: udp mbox: 6
+I (1873) wifi_init: tcp mbox: 6
+I (1873) wifi_init: tcp tx win: 5760
+I (1873) wifi_init: tcp rx win: 5760
+I (1883) wifi_init: tcp mss: 1440
+I (1883) wifi_init: WiFi IRAM OP enabled
+I (1883) wifi_init: WiFi RX IRAM OP enabled
+W (1893) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2
+I (1903) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10
+I (1943) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)
+I (1963) wifi:mode : sta (02:00:00:00:00:01)
+I (1963) wifi:enable tsf
+I (1983) wifi:state: init -> auth (0xb0)
+I (2623) wifi:state: auth -> assoc (0x0)
+I (3623) wifi:state: assoc -> init (0x400)
+W (3633) SECURE_IOT: Wi-Fi disconnected; retrying
+I (5933) wifi:state: init -> auth (0xb0)
+I (9943) wifi:state: auth -> init (0x200)
+W (9953) SECURE_IOT: Wi-Fi disconnected; retrying
+I (12263) wifi:state: init -> auth (0xb0)
+I (12873) wifi:state: auth -> assoc (0x0)
+I (12903) wifi:state: assoc -> run (0x10)
+I (12923) wifi:connected with <wifi-ssid>, aid = 3, channel 1, BW20, bssid = 02:00:00:00:00:02
+I (12923) wifi:security: WPA3-SAE H2E, phy: bgn, rssi: -41, cipher(pairwise:0x3, group:0x3), pmf:1
+I (12943) wifi:pm start, type: 1
+
+I (12943) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (12943) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+I (12953) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us
+I (12963) wifi:AP's beacon interval = 102400 us, DTIM period = 2
+I (12983) wifi:<ba-add>idx:0 (ifx:0, 02:00:00:00:00:02), tid:0, ssn:0, winSize:64
+I (14263) esp_netif_handlers: sta ip: 192.0.2.62, mask: 255.255.255.0, gw: 192.0.2.1
+I (14263) SECURE_IOT: Device IP: 192.0.2.62
+I (14263) SECURE_IOT: PASS: Wi-Fi connected
+I (14263) SECURE_IOT: Remote logging configured for 192.0.2.10:9000
+I (14273) SECURE_IOT: ========== OTA SESSION START ==========
+I (14273) SECURE_IOT: Compiled firmware version: 11
+I (14283) SECURE_IOT: Main task stack headroom before manifest download: 1440 bytes
+I (14293) SECURE_IOT: Downloading firmware manifest
+I (24523) SECURE_IOT: Main task stack headroom after manifest download: 1440 bytes
+I (24963) SECURE_IOT: PASS: Vendor manifest signature verified
+I (24973) SECURE_IOT: PASS: Manifest signature verified
+I (24973) SECURE_IOT: Running firmware version: 11
+I (24973) SECURE_IOT: Available firmware version: 12
+I (24973) SECURE_IOT: Newer firmware detected: 11 -> 12
+I (24983) SECURE_IOT: Writing firmware to partition: ota_1
+I (24993) SECURE_IOT: Downloading firmware binary
+I (39153) SECURE_IOT: PASS: Firmware SHA-256 verified
+I (39163) SECURE_IOT: Received 985280 bytes
+I (39163) esp_image: segment 0: paddr=001a0020 vaddr=3c0c0020 size=249a4h (149924) map
+I (39183) esp_image: segment 1: paddr=001c49cc vaddr=3fc98600 size=05270h ( 21104) 
+I (39193) esp_image: segment 2: paddr=001c9c44 vaddr=40374000 size=063d4h ( 25556) 
+I (39193) esp_image: segment 3: paddr=001d0020 vaddr=42000020 size=b2650h (730704) map
+I (39293) esp_image: segment 4: paddr=00282678 vaddr=4037a3d4 size=0e17ch ( 57724) 
+I (39303) esp_image: segment 5: paddr=002907fc vaddr=50000000 size=0002ch (    44) 
+I (39313) esp_image: segment 6: paddr=00290830 vaddr=600fe000 size=0006ch (   108) 
+I (39313) esp_image: segment 0: paddr=001a0020 vaddr=3c0c0020 size=249a4h (149924) map
+I (39343) esp_image: segment 1: paddr=001c49cc vaddr=3fc98600 size=05270h ( 21104) 
+I (39343) esp_image: segment 2: paddr=001c9c44 vaddr=40374000 size=063d4h ( 25556) 
+I (39353) esp_image: segment 3: paddr=001d0020 vaddr=42000020 size=b2650h (730704) map
+I (39453) esp_image: segment 4: paddr=00282678 vaddr=4037a3d4 size=0e17ch ( 57724) 
+I (39463) esp_image: segment 5: paddr=002907fc vaddr=50000000 size=0002ch (    44) 
+I (39463) esp_image: segment 6: paddr=00290830 vaddr=600fe000 size=0006ch (   108) 
+I (39523) SECURE_IOT: PASS: New firmware selected for next boot
+W (39523) SECURE_IOT: Restarting into updated firmware
+I (40523) wifi:state: run -> init (0x0)
+I (40533) wifi:pm stop, total sleep time: 11842384 us / 27586686 us
+
+I (40533) wifi:<ba-del>idx:0, tid:0
+W (40533) SECURE_IOT: Wi-Fi disconnected; retrying
+I (40603) wifi:flush txq
+I (40603) wifi:stop sw txq
+I (40603) wifi:lmac stop hw txq
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037d271
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1544
+load:0x403c8700,len:0xe04
+load:0x403cb700,len:0x2fa0
+entry 0x403c8908
+
+[PUF_HOOK] Diagnostic hook bootloader_before_init executed (Target: 0x3FCF1000)
+I (36) boot: ESP-IDF v6.1 2nd stage bootloader
+I (36) boot: compile time Oct 29 2026 21:54:13
+I (36) boot: Multicore bootloader
+I (37) boot: chip revision: v0.2
+I (39) boot: efuse block revision: v1.3
+I (43) boot.esp32s3: Boot SPI Speed : 80MHz
+I (47) boot.esp32s3: SPI Mode       : DIO
+I (50) boot.esp32s3: SPI Flash Size : 8MB
+I (54) boot: Enabling RNG early entropy source...
+I (59) boot: Partition Table:
+I (61) boot: ## Label            Usage          Type ST Offset   Length
+I (68) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (74) boot:  1 otadata          OTA data         01 00 0000f000 00002000
+I (81) boot:  2 phy_init         RF data          01 01 00011000 00001000
+I (87) boot:  3 ota_0            OTA app          00 10 00020000 00180000
+I (94) boot:  4 ota_1            OTA app          00 11 001a0000 00180000
+I (100) boot: End of partition table
+I (137) esp_image: segment 0: paddr=001a0020 vaddr=3c0c0020 size=249a4h (149924) map
+I (165) esp_image: segment 1: paddr=001c49cc vaddr=3fc98600 size=05270h ( 21104) load
+I (170) esp_image: segment 2: paddr=001c9c44 vaddr=40374000 size=063d4h ( 25556) load
+I (176) esp_image: segment 3: paddr=001d0020 vaddr=42000020 size=b2650h (730704) map
+I (310) esp_image: segment 4: paddr=00282678 vaddr=4037a3d4 size=0e17ch ( 57724) load
+I (323) esp_image: segment 5: paddr=002907fc vaddr=50000000 size=0002ch (    44) load
+I (323) esp_image: segment 6: paddr=00290830 vaddr=600fe000 size=0006ch (   108) load
+I (336) boot: Loaded app from partition at offset 0x1a0000
+I (336) boot: Disabling RNG early entropy source...
+I (349) cpu_start: Multicore app
+I (357) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (358) cpu_start: Pro cpu start user code
+I (358) cpu_start: cpu freq: 160000000 Hz
+I (359) app_init: Application information:
+I (363) app_init: Project name:     secure_iot_device
+I (368) app_init: App version:      835a371-dirty
+I (372) app_init: Compile time:     Oct 29 2026 21:39:31
+I (377) app_init: ELF file SHA256:  3a06cab1b...
+I (382) app_init: ESP-IDF:          v6.1
+I (385) efuse_init: Min chip rev:     v0.0
+I (389) efuse_init: Max chip rev:     v0.99 
+I (393) efuse_init: Chip rev:         v0.2
+I (397) heap_init: Initializing. RAM available for dynamic allocation:
+I (403) heap_init: At 3FCAE3E0 len 0003B330 (236 KiB): RAM
+I (409) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (414) heap_init: At 3FCF0000 len 00004000 (16 KiB): DRAM
+I (419) heap_init: At 3FCF4400 len 00003C00 (15 KiB): DRAM
+I (424) heap_init: At 600FE06C len 00001F7C (7 KiB): RTCRAM
+I (430) spi_flash: detected chip: gd
+I (433) spi_flash: flash io: dio
+I (436) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (442) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (449) main_task: Started on CPU0
+I (479) main_task: Calling app_main()
+W (499) PUF: reset reason 3 is not a power-on: PUF unavailable until next cold boot
+I (499) PUF: state: WARM_RESET (no PUF this boot)
+I (499) SECURE_IOT: Secure IoT device starting
+I (509) SECURE_IOT: [I1] boot fw=12 reset=SW puf=WARM_RESET (no PUF this boot) ds_round=0
+I (509) SECURE_IOT: Compiled firmware version: 12
+I (949) SECURE_IOT: PASS: Valid ECDSA signature accepted
+I (1369) SECURE_IOT: PASS: Tampered signature rejected
+I (1369) SECURE_IOT: PASS: ECDSA self-tests completed
+I (1419) SECURE_IOT: PASS: New firmware confirmed valid
+I (1419) pqc: [PQC_OTA] ota/max_ver 11 -> 12
+I (1419) pp: pp rom version: e7ae62f
+I (1419) net80211: net80211 rom version: e7ae62f
+I (1429) wifi:wifi driver task: 3fced644, prio:23, stack:6656, core=0
+I (1439) wifi:wifi firmware version: e12a754
+I (1439) wifi:wifi certification version: v7.0
+I (1439) wifi:config NVS flash: enabled
+I (1439) wifi:config nano formatting: disabled
+I (1439) wifi:Init data frame dynamic rx buffer num: 32
+I (1449) wifi:Init static rx mgmt buffer num: 5
+I (1449) wifi:Init management short buffer num: 32
+I (1459) wifi:Init dynamic tx buffer num: 32
+I (1459) wifi:Init static tx FG buffer num: 2
+I (1469) wifi:Init static rx buffer size: 1600
+I (1469) wifi:Init static rx buffer num: 10
+I (1469) wifi:Init dynamic rx buffer num: 32
+I (1479) wifi_init: rx ba win: 6
+I (1479) wifi_init: accept mbox: 6
+I (1479) wifi_init: tcpip mbox: 32
+I (1489) wifi_init: udp mbox: 6
+I (1489) wifi_init: tcp mbox: 6
+I (1489) wifi_init: tcp tx win: 5760
+I (1499) wifi_init: tcp rx win: 5760
+I (1499) wifi_init: tcp mss: 1440
+I (1499) wifi_init: WiFi IRAM OP enabled
+I (1509) wifi_init: WiFi RX IRAM OP enabled
+W (1509) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2
+I (1519) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10
+I (1559) wifi:mode : sta (02:00:00:00:00:01)
+I (1559) wifi:enable tsf
+I (1569) wifi:state: init -> auth (0xb0)
+I (2159) wifi:state: auth -> assoc (0x0)
+I (2189) wifi:state: assoc -> run (0x10)
+I (2219) wifi:connected with <wifi-ssid>, aid = 4, channel 1, BW20, bssid = 02:00:00:00:00:02
+I (2219) wifi:security: WPA3-SAE H2E, phy: bgn, rssi: -43, cipher(pairwise:0x3, group:0x3), pmf:1
+I (2229) wifi:pm start, type: 1
+
+I (2229) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (2239) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+I (2339) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us
+I (2339) wifi:AP's beacon interval = 102400 us, DTIM period = 2
+I (2759) wifi:<ba-add>idx:0 (ifx:0, 02:00:00:00:00:02), tid:0, ssn:0, winSize:64
+I (3779) esp_netif_handlers: sta ip: 192.0.2.62, mask: 255.255.255.0, gw: 192.0.2.1
+I (3779) SECURE_IOT: Device IP: 192.0.2.62
+I (3779) SECURE_IOT: PASS: Wi-Fi connected
+I (3779) SECURE_IOT: Remote logging configured for 192.0.2.10:9000
+I (3789) SECURE_IOT: ========== OTA SESSION START ==========
+I (3789) SECURE_IOT: Compiled firmware version: 12
+I (3799) pqc: [PQC_OTA] session start server=http://192.0.2.10:8001 running=v12 install=1
+I (3829) pqc: [PQC] session: task stack used_peak=676 of 24576
+I (3829) pqc: [PQC_OTA] result NO_KEY
+I (3829) SECURE_IOT: [I1] session result=NO_KEY free_internal=229972 min_ever_internal=226072
+W (3829) SECURE_IOT: PQC OTA unavailable (NO_KEY); classical manifest check
+I (3839) SECURE_IOT: Main task stack headroom before manifest download: 1596 bytes
+I (3849) SECURE_IOT: Downloading firmware manifest
+I (3899) SECURE_IOT: Main task stack headroom after manifest download: 1596 bytes
+I (4339) SECURE_IOT: PASS: Vendor manifest signature verified
+I (4339) SECURE_IOT: PASS: Manifest signature verified
+I (4349) SECURE_IOT: Running firmware version: 12
+I (4349) SECURE_IOT: Available firmware version: 12
+I (4349) SECURE_IOT: No update needed; available version is not newer
+I (4359) SECURE_IOT: OTA check completed
+I (4359) SECURE_IOT: Current application remains operational
+I (4369) main_task: Returned from app_main()
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1544
+load:0x403c8700,len:0xe04
+load:0x403cb700,len:0x2fa0
+entry 0x403c8908
+
+[PUF_HOOK] Diagnostic hook bootloader_before_init executed (Target: 0x3FCF1000)
+I (32) boot: ESP-IDF v6.1 2nd stage bootloader
+I (32) boot: compile time Oct 29 2026 21:54:13
+I (32) boot: Multicore bootloader
+I (32) boot: chip revision: v0.2
+I (35) boot: efuse block revision: v1.3
+I (38) boot.esp32s3: Boot SPI Speed : 80MHz
+I (42) boot.esp32s3: SPI Mode       : DIO
+I (46) boot.esp32s3: SPI Flash Size : 8MB
+I (50) boot: Enabling RNG early entropy source...
+I (54) boot: Partition Table:
+I (57) boot: ## Label            Usage          Type ST Offset   Length
+I (63) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (70) boot:  1 otadata          OTA data         01 00 0000f000 00002000
+I (76) boot:  2 phy_init         RF data          01 01 00011000 00001000
+I (83) boot:  3 ota_0            OTA app          00 10 00020000 00180000
+I (89) boot:  4 ota_1            OTA app          00 11 001a0000 00180000
+I (96) boot: End of partition table
+I (99) esp_image: segment 0: paddr=001a0020 vaddr=3c0c0020 size=249a4h (149924) map
+I (134) esp_image: segment 1: paddr=001c49cc vaddr=3fc98600 size=05270h ( 21104) load
+I (139) esp_image: segment 2: paddr=001c9c44 vaddr=40374000 size=063d4h ( 25556) load
+I (145) esp_image: segment 3: paddr=001d0020 vaddr=42000020 size=b2650h (730704) map
+I (278) esp_image: segment 4: paddr=00282678 vaddr=4037a3d4 size=0e17ch ( 57724) load
+I (292) esp_image: segment 5: paddr=002907fc vaddr=50000000 size=0002ch (    44) load
+I (292) esp_image: segment 6: paddr=00290830 vaddr=600fe000 size=0006ch (   108) load
+I (305) boot: Loaded app from partition at offset 0x1a0000
+I (305) boot: Disabling RNG early entropy source...
+I (318) cpu_start: Multicore app
+I (326) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (327) cpu_start: Pro cpu start user code
+I (327) cpu_start: cpu freq: 160000000 Hz
+I (328) app_init: Application information:
+I (332) app_init: Project name:     secure_iot_device
+I (337) app_init: App version:      835a371-dirty
+I (341) app_init: Compile time:     Oct 29 2026 21:39:31
+I (346) app_init: ELF file SHA256:  3a06cab1b...
+I (351) app_init: ESP-IDF:          v6.1
+I (354) efuse_init: Min chip rev:     v0.0
+I (358) efuse_init: Max chip rev:     v0.99 
+I (362) efuse_init: Chip rev:         v0.2
+I (366) heap_init: Initializing. RAM available for dynamic allocation:
+I (372) heap_init: At 3FCAE3E0 len 0003B330 (236 KiB): RAM
+I (377) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (383) heap_init: At 3FCF0000 len 00004000 (16 KiB): DRAM
+I (388) heap_init: At 3FCF4400 len 00003C00 (15 KiB): DRAM
+I (393) heap_init: At 600FE06C len 00001F7C (7 KiB): RTCRAM
+I (399) spi_flash: detected chip: gd
+I (402) spi_flash: flash io: dio
+I (405) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (411) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (418) main_task: Started on CPU0
+I (448) main_task: Calling app_main()
+I (898) PUF: helper record signature OK (v2, bound to this chip's MAC)
+I (908) PUF: key reconstructed: BCH corrected 1,1 of 24 per block; 283 of 5110 raw bits
+I (918) PUF: key fingerprint e2db2c5068053172 (public, for comparing boots)
+I (918) PUF: state: READY
+I (918) SECURE_IOT: Secure IoT device starting
+I (918) SECURE_IOT: [I1] boot fw=12 reset=POWERON puf=READY ds_round=0
+I (938) pqc: [PQC] device_id=f56263de5b7a2147616e6f37bc3faf6f
+I (958) pqc: [PQC] identity: task stack used_peak=10228 of 24576
+I (958) SECURE_IOT: Compiled firmware version: 12
+I (1378) SECURE_IOT: PASS: Valid ECDSA signature accepted
+I (1808) SECURE_IOT: PASS: Tampered signature rejected
+I (1808) SECURE_IOT: PASS: ECDSA self-tests completed
+I (1808) pp: pp rom version: e7ae62f
+I (1808) net80211: net80211 rom version: e7ae62f
+I (1828) wifi:wifi driver task: 3fced770, prio:23, stack:6656, core=0
+I (1838) wifi:wifi firmware version: e12a754
+I (1838) wifi:wifi certification version: v7.0
+I (1838) wifi:config NVS flash: enabled
+I (1838) wifi:config nano formatting: disabled
+I (1838) wifi:Init data frame dynamic rx buffer num: 32
+I (1848) wifi:Init static rx mgmt buffer num: 5
+I (1848) wifi:Init management short buffer num: 32
+I (1858) wifi:Init dynamic tx buffer num: 32
+I (1858) wifi:Init static tx FG buffer num: 2
+I (1858) wifi:Init static rx buffer size: 1600
+I (1868) wifi:Init static rx buffer num: 10
+I (1868) wifi:Init dynamic rx buffer num: 32
+I (1878) wifi_init: rx ba win: 6
+I (1878) wifi_init: accept mbox: 6
+I (1878) wifi_init: tcpip mbox: 32
+I (1878) wifi_init: udp mbox: 6
+I (1888) wifi_init: tcp mbox: 6
+I (1888) wifi_init: tcp tx win: 5760
+I (1888) wifi_init: tcp rx win: 5760
+I (1898) wifi_init: tcp mss: 1440
+I (1898) wifi_init: WiFi IRAM OP enabled
+I (1898) wifi_init: WiFi RX IRAM OP enabled
+W (1908) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2
+I (1918) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10
+I (1958) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)
+I (2008) wifi:mode : sta (02:00:00:00:00:01)
+I (2008) wifi:enable tsf
+I (2018) wifi:state: init -> auth (0xb0)
+I (2608) wifi:state: auth -> assoc (0x0)
+I (3608) wifi:state: assoc -> init (0x400)
+W (3618) SECURE_IOT: Wi-Fi disconnected; retrying
+I (5918) wifi:state: init -> auth (0xb0)
+I (5958) wifi:state: auth -> assoc (0x0)
+I (5988) wifi:state: assoc -> run (0x10)
+I (6018) wifi:connected with <wifi-ssid>, aid = 5, channel 1, BW20, bssid = 02:00:00:00:00:02
+I (6018) wifi:security: WPA3-SAE H2E, phy: bgn, rssi: -40, cipher(pairwise:0x3, group:0x3), pmf:1
+I (6028) wifi:pm start, type: 1
+
+I (6028) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (6028) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+I (6068) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us
+I (6068) wifi:AP's beacon interval = 102400 us, DTIM period = 2
+I (6068) wifi:<ba-add>idx:0 (ifx:0, 02:00:00:00:00:02), tid:0, ssn:0, winSize:64
+I (7098) esp_netif_handlers: sta ip: 192.0.2.62, mask: 255.255.255.0, gw: 192.0.2.1
+I (7098) SECURE_IOT: Device IP: 192.0.2.62
+I (7098) SECURE_IOT: PASS: Wi-Fi connected
+I (7098) SECURE_IOT: Remote logging configured for 192.0.2.10:9000
+I (7108) SECURE_IOT: ========== OTA SESSION START ==========
+I (7108) SECURE_IOT: Compiled firmware version: 12
+I (7118) pqc: [PQC_OTA] session start server=http://192.0.2.10:8001 running=v12 install=1
+I (8148) pqc: [PQC] session open id=cb1bda0c3c3cb29ae55f54363d8f88c4 device_id=f56263de5b7a2147616e6f37bc3faf6f total_ms=1024 sh_process_ms=52
+I (8428) pqc: [PQC_OTA] reported v12 confirmed: {"ok":true}
+I (8648) pqc: [PQC_OTA] check: {"update":false}
+I (8968) pqc: [PQC] session: task stack used_peak=18004 of 24576
+I (8968) pqc: [PQC_OTA] result NO_UPDATE
+I (8968) SECURE_IOT: [I1] session result=NO_UPDATE free_internal=228700 min_ever_internal=218676
+I (8968) SECURE_IOT: OTA check completed
+I (8978) SECURE_IOT: Current application remains operational
+I (8978) main_task: Returned from app_main()
+
+--- exit ---
