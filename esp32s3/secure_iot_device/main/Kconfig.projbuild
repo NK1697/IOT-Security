@@ -1,0 +1,61 @@
+menu "Secure IoT device"
+
+    comment "Wi-Fi and server settings. Set them with 'make config' or 'idf.py menuconfig'."
+    comment "Your values go in the git-ignored sdkconfig (or sdkconfig.local), never in main.c."
+
+    config SECURE_IOT_WIFI_SSID
+        string "Wi-Fi network name (SSID)"
+        default ""
+        help
+            Name of the 2.4 GHz Wi-Fi network the device joins. Left empty, the device
+            boots, confirms its firmware and reports "Wi-Fi not configured" instead of
+            looking for an update.
+
+    config SECURE_IOT_WIFI_PASSWORD
+        string "Wi-Fi password"
+        default ""
+        help
+            WPA2/WPA3 passphrase. Empty for an open network. It ends up in the firmware
+            image, so do not publish images built with your real password.
+
+    config SECURE_IOT_PQC_SERVER_URL
+        string "PQC OTA server URL (pqc_ota_server.py)"
+        default "http://192.0.2.10:8001"
+        help
+            Base URL of server/pqc/pqc_ota_server.py, no trailing slash. Use the LAN IP
+            of the computer running 'make serve'. The default 192.0.2.10 is a reserved
+            documentation address (RFC 5737) and never answers.
+
+    config SECURE_IOT_MANIFEST_URL
+        string "Classical manifest URL (legacy profile and fallback only)"
+        default "http://192.0.2.10:8000/firmware.manifest"
+        help
+            Text manifest for the pre-PQC ECDSA flow (server/ota_http_server.py). Only the
+            'legacy' and 'i1' firmware profiles use it. The 'release' profile never does.
+
+    config SECURE_IOT_FIRMWARE_URL
+        string "Classical firmware URL (legacy profile and fallback only)"
+        default "http://192.0.2.10:8000/firmware.bin"
+        help
+            Firmware image for the classical flow. See SECURE_IOT_MANIFEST_URL.
+
+    config SECURE_IOT_REMOTE_LOG
+        bool "Copy log lines to a UDP log receiver"
+        default n
+        help
+            Sends every log line in plain text over UDP to tools/ota_log_receiver.py.
+            Handy on a bench, but anyone on the network can read it. Keep it off in
+            production builds.
+
+    config SECURE_IOT_REMOTE_LOG_IP
+        string "UDP log receiver IPv4 address"
+        depends on SECURE_IOT_REMOTE_LOG
+        default "192.0.2.10"
+
+    config SECURE_IOT_REMOTE_LOG_PORT
+        int "UDP log receiver port"
+        depends on SECURE_IOT_REMOTE_LOG
+        range 1 65535
+        default 9000
+
+endmenu

@@ -1,0 +1,15 @@
+# sdkconfig.local.example - copy to sdkconfig.local (git-ignored) and fill in your values.
+#   cp sdkconfig.local.example sdkconfig.local
+# sdkconfig.local is applied on top of sdkconfig.defaults whenever sdkconfig is generated.
+# An existing sdkconfig wins over both: run `make config-local` to regenerate it from these
+# files, or edit settings interactively with `make config` (idf.py menuconfig).
+CONFIG_SECURE_IOT_WIFI_SSID="my-wifi"
+CONFIG_SECURE_IOT_WIFI_PASSWORD="my-wifi-password"
+# LAN IP of the computer that runs `make serve`
+CONFIG_SECURE_IOT_PQC_SERVER_URL="http://192.168.1.50:8001"
+CONFIG_SECURE_IOT_MANIFEST_URL="http://192.168.1.50:8000/firmware.manifest"
+CONFIG_SECURE_IOT_FIRMWARE_URL="http://192.168.1.50:8000/firmware.bin"
+# Optional bench logging over UDP to tools/ota_log_receiver.py (plain text; keep off in production)
+# CONFIG_SECURE_IOT_REMOTE_LOG=y
+# CONFIG_SECURE_IOT_REMOTE_LOG_IP="192.168.1.50"
+# CONFIG_SECURE_IOT_REMOTE_LOG_PORT=9000
