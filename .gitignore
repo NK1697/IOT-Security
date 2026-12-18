@@ -1,9 +1,83 @@
+# ---------------------------------------------------------------------------
+# secure-iot .gitignore. Rule of thumb: commit source, public keys and proof
+# logs; never commit build output, local config, private keys or runtime state.
+# ---------------------------------------------------------------------------
+
+# --- Private keys and secrets (these live in ~/secure-iot-keys, never here) --
+*_sk.bin
+*private*.pem
+*provisioning_p256*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+
+# --- ESP-IDF build output and local configuration --------------------------
+build/
+build-*/
+managed_components/
+dependencies.lock
+# Generated from sdkconfig.defaults (+ your values): holds your Wi-Fi password
+sdkconfig
+sdkconfig.old
+sdkconfig.local
+sdkconfig.*.local
+!sdkconfig.defaults
+!sdkconfig.local.example
+# ESP-IDF itself is installed separately (see README), not vendored
+v6.1/
+esp-idf/
+
+# --- Signed releases and firmware images (images embed your Wi-Fi config) ---
+server/signed/
+server/signed_v2/
+server/signed_v2_negative/
+server/test_tampered*/
+releases/
+*.elf
+*.map
+*_flashed.bin
+
+# --- Server runtime state ---------------------------------------------------
+server/pqc/state/
+*.sqlite3
+*.sqlite3-journal
+*.db
+
+# --- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# --- Logs and captures (curated proof logs in server/pqc/logs/ are kept) ----
+*.log
+!server/pqc/logs/*.log
+*.jsonl
+captures/
+ota-network.log
+
+# --- Host test binaries and native build leftovers -------------------------
+a.out
+*.o
+*.out
+components/*/test/build/
+esp32s3/secure_iot_device/components/*/test/out/
 sign_firmware
 secure_boot
-*.o
+device_data/
 
-device_data/boot_state.txt
-
-keys/vendor_private.pem
-
+# --- Editors, OS, scratch ---------------------------------------------------
 .DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+*.bak
+*.bak_*
+*.orig
+.local/
